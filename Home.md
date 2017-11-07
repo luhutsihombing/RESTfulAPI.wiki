@@ -5,7 +5,8 @@ Welcome to the RESTfulAPI wiki!
 - Run CMD and active in path file result clone : .../path/xampp/htdocs/
 - type in the CMD : "php artisan serve --port=8080"
 - Laravel development server started: <http://127.0.0.1:8080>
-- now open browser : http://127.0.0.1:8080
+- now open browser : http://127.0.0.1:8080 (only GET)
+- http://127.0.0.1:8080/api/distance/calc (POST) ==> get Distance and Duration
 - to test method POST use Postman, post parameter example : 
  
 {"origin":[{
