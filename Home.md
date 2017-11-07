@@ -8,19 +8,19 @@ Welcome to the RESTfulAPI wiki!
 - now open browser : http://127.0.0.1:8080
 - to test method POST use Postman, post parameter example : 
  
-_{"origin":[{_
-_"latitude":"-6.2017815",_
-_"longitude":"106.79848359"_
-_}_
-_],"destionation":[{_
-_"latitude":"-6.23408989",_
-_"longitude":"106.8241852"_
-_}_
-_], "vehicle": [_
-     _{_
-         _"type":"motorcycle",_
-         _"distance_per_litre":25,_
-         _"price_per_litre":6500         _
-    _}      _
-   _]_
-_}_
+{"origin":[{
+"latitude":"-6.2017815",
+"longitude":"106.79848359"
+}
+],"destionation":[{
+"latitude":"-6.23408989",
+"longitude":"106.8241852"
+}
+], "vehicle": [
+     {
+         "type":"motorcycle",
+         "distance_per_litre":25,
+         "price_per_litre":6500         
+    }      
+   ]
+}
